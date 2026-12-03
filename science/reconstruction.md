@@ -57,7 +57,7 @@ The normalized nonconstant part of this sum has total Fourier weight $`(1-w_*)/w
 
 For $`u\le-B`$ use the lowest eigenvalue, or apply the positive argument to the sign-reversed Hamiltonian conjugated by the alternating diagonal signs. Factoring the logarithm in this proof is the minimum-phase method. The detuning makes an unknown spectral atom dominate, which implements the method using only the available Hamiltonian control. [Huang, Eldar, and Sidiropoulos, IEEE Transactions on Signal Processing 64, 6105–6117 (2016)](https://www.weizmann.ac.il/math/yonina/sites/math.yonina/files/publications/Phase%20Retrieval%20from%201D%20Fourier%20Measurements.pdf)
 
-For the converse, take any $`|u|\lt B`$. Choose a centered irreducible Jacobi matrix $`C`$ with $`\|C\|\lt B-|u|`$ and a nonzero site energy away from site 1. With $`S=\operatorname{diag}(1,-1,1,\ldots)`$, the distinct matrix $`C'=-SCS`$ retains positive hoppings and the same norm. Both
+For the converse, take any $`|u|\lt B`$. Choose a centered irreducible Jacobi matrix $`C`$ with $`\|C\|\lt B-|u|`$ and a nonzero site energy away from site 1. With $`S=\mathrm{diag}(1,-1,1,\ldots)`$, the distinct matrix $`C'=-SCS`$ retains positive hoppings and the same norm. Both
 
 ```math
 H=C+u(I-Q),\qquad H'=C'+u(I-Q)
