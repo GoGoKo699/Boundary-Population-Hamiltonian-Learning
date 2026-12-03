@@ -1,0 +1,18 @@
+# Boundary Population Hamiltonian Learning
+
+> Learn a real nearest-neighbor chain in its single-excitation sector from one endpoint's return probability under calibrated static endpoint shifts.
+
+## Science
+
+- [Model and statements](science/model.md): State preparation, allowed shift, endpoint readout, gauge, and exact theorem scopes.
+- [Exact reconstruction](science/reconstruction.md): Two-setting derivative contrast, one-setting spectral factorization, and matching ambiguities below the detuning threshold.
+- [Finite data and shot complexity](science/finite-window.md): Fixed exact sampling designs, small-time conditioning, and the adaptive shot lower bound.
+- [Related work](references/RELATED_WORK.md): Comparison with coherence-resolved endpoint spectroscopy, inverse spectral data, and minimum-phase signal recovery.
+
+## Study and verification
+
+- [Educational bridge](learning/WATROUS_BRIDGE.md): Spectral decomposition and quantum measurement background.
+- [Milestones](learning/MILESTONES.md): Thirty connected questions and learning targets.
+- [Verification](verification/README.md): Reproducible tests, exact witnesses and their scope.
+
+The exact one-setting threshold concerns uniform identifiability from ideal data under a known centered operator-norm bound. The short-window shot exponent concerns fixed chain length, two fixed settings and independent Bernoulli trials with ideal preparation and detection.
