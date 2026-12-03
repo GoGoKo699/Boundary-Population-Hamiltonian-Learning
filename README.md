@@ -4,7 +4,7 @@
 
 | Static settings | Exact identification from endpoint population traces |
 | --- | --- |
-| One prescribed shift $`u`$ with a known bound $`\|H-H_{11}I\|\le B`$ | A uniform guarantee holds exactly when $`|u|\ge B`$. |
+| One prescribed shift $`u`$ with a known bound $`\lVert H-H_{11}I\rVert\le B`$ | A uniform guarantee holds exactly when $`\lvert u\rvert\ge B`$. |
 | Zero shift and one known nonzero shift | Every finite irreducible real chain is identifiable. The method uses even derivatives through order $`2n`$ for an $`n`$-site chain. |
 
 A strong shift places more than half the spectral weight of the endpoint on one extremal eigenstate. This makes the return amplitude recoverable by one-sided Fourier factorization of the log intensity. With two settings, the shift instead makes the odd spectral moments appear in differences of even return-probability derivatives. The construction uses the same basis preparation and readout throughout.

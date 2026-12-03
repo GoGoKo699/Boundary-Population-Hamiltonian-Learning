@@ -36,28 +36,28 @@ The site parameters can be read off from these moments by counting closed walks 
 
 ## Exact one-setting threshold with a known norm bound
 
-Suppose $`n\ge2`$ and the centered Hamiltonian satisfies $`\|H\|\le B`$ with $`B>0`$. A single preset detuning $`u`$ identifies every such chain if and only if $`|u|\ge B`$.
+Suppose $`n\ge2`$ and the centered Hamiltonian satisfies $`\|H\|\le B`$ with $`B\gt 0`$. A single preset detuning $`u`$ identifies every such chain if and only if $`|u|\ge B`$.
 
-First take $`u\ge B`$. Write the biased matrix in block form with measured-site energy $`u`$, tail matrix $`D`$, and coupling vector $`v`$. The largest eigenvalue $`\lambda_*`$ of the biased matrix is strictly greater than $`u`$ because $`v\ne0`$. Strict interlacing for an irreducible Jacobi matrix gives $`\lambda_{\max}(D)<B`$. The Schur complement and normalization of the associated eigenvector give
+First take $`u\ge B`$. Write the biased matrix in block form with measured-site energy $`u`$, tail matrix $`D`$, and coupling vector $`v`$. The largest eigenvalue $`\lambda_*`$ of the biased matrix is strictly greater than $`u`$ because $`v\ne0`$. Strict interlacing for an irreducible Jacobi matrix gives $`\lambda_{\max}(D)\lt B`$. The Schur complement and normalization of the associated eigenvector give
 
 ```math
 \lambda_*-u=v^\top(\lambda_*I-D)^{-1}v,
 \qquad
 w_*^{-1}=1+v^\top(\lambda_*I-D)^{-2}v
-\le1+\frac{\lambda_*-u}{\lambda_*-\lambda_{\max}(D)}<2,
+\le1+\frac{\lambda_*-u}{\lambda_*-\lambda_{\max}(D)}\lt 2,
 ```
 
 where $`w_*`$ is its weight at the measured site. The return amplitude after shifting the largest eigenvalue to zero takes the form
 
 ```math
-A(t)=w_*+\sum_{j\ne *}w_j e^{i(\lambda_*-\lambda_j)t},\qquad w_*>\tfrac12.
+A(t)=w_*+\sum_{j\ne *}w_j e^{i(\lambda_*-\lambda_j)t},\qquad w_*\gt \tfrac12.
 ```
 
-The normalized nonconstant part of this sum has total Fourier weight $`(1-w_*)/w_*<1`$. Thus the power series for $`\log A`$ about its constant term converges absolutely in the Fourier coefficients, and its only nonconstant frequencies are positive. From $`\log P_u=\log A+\overline{\log A}`$, retain the positive frequencies and half the constant to recover $`\log A`$. Exponentiation recovers $`A`$ and its finitely supported spectral measure. The measured-site expectation of the biased Hamiltonian is the known number $`u`$, which sets the energy origin after the extreme eigenvalue was shifted to zero. Orthogonal polynomials give the biased Jacobi matrix. Subtracting $`uQ`$ recovers $`H`$.
+The normalized nonconstant part of this sum has total Fourier weight $`(1-w_*)/w_*\lt 1`$. Thus the power series for $`\log A`$ about its constant term converges absolutely in the Fourier coefficients, and its only nonconstant frequencies are positive. From $`\log P_u=\log A+\overline{\log A}`$, retain the positive frequencies and half the constant to recover $`\log A`$. Exponentiation recovers $`A`$ and its finitely supported spectral measure. The measured-site expectation of the biased Hamiltonian is the known number $`u`$, which sets the energy origin after the extreme eigenvalue was shifted to zero. Orthogonal polynomials give the biased Jacobi matrix. Subtracting $`uQ`$ recovers $`H`$.
 
 For $`u\le-B`$ use the lowest eigenvalue, or apply the positive argument to the sign-reversed Hamiltonian conjugated by the alternating diagonal signs. Factoring the logarithm in this proof is the minimum-phase method. The detuning makes an unknown spectral atom dominate, which implements the method using only the available Hamiltonian control. [Huang, Eldar, and Sidiropoulos, IEEE Transactions on Signal Processing 64, 6105–6117 (2016)](https://www.weizmann.ac.il/math/yonina/sites/math.yonina/files/publications/Phase%20Retrieval%20from%201D%20Fourier%20Measurements.pdf)
 
-For the converse, take any $`|u|<B`$. Choose a centered irreducible Jacobi matrix $`C`$ with $`\|C\|<B-|u|`$ and a nonzero site energy away from site 1. With $`S=\operatorname{diag}(1,-1,1,\ldots)`$, the distinct matrix $`C'=-SCS`$ retains positive hoppings and the same norm. Both
+For the converse, take any $`|u|\lt B`$. Choose a centered irreducible Jacobi matrix $`C`$ with $`\|C\|\lt B-|u|`$ and a nonzero site energy away from site 1. With $`S=\operatorname{diag}(1,-1,1,\ldots)`$, the distinct matrix $`C'=-SCS`$ retains positive hoppings and the same norm. Both
 
 ```math
 H=C+u(I-Q),\qquad H'=C'+u(I-Q)
@@ -67,4 +67,4 @@ are centered and obey the norm bound. Applying the advertised detuning gives $`C
 
 There are also zero-detuning ambiguities beyond a common energy shift and spectral reflection. The supports $`\{0,1,4,10,12,17\}`$ and $`\{0,1,8,11,13,17\}`$, each with weights $`1/6`$, share the fifteen positive gaps $`\{1,2,3,4,5,6,7,8,9,10,11,12,13,16,17\}`$. Their return intensities have the same constant and the same cosine coefficients. The supports are neither translates nor reflections of each other, and both measures give irreducible Jacobi matrices. [Bloom, Journal of Combinatorial Theory, Series A 22, 378–379 (1977)](https://doi.org/10.1016/0097-3165(77)90013-9)
 
-Even at the threshold the dominant weight is strictly larger than one half for each irreducible chain. It can approach one half across different chains. For instance, at $`u=B`$ take a two-site chain with $`b_2=B-\eta`$ and $`J_1^2=B\eta`$ for $`0<\eta<B`$. The centered norm is $`B`$ and the dominant weight tends to one half as $`\eta\downarrow0`$. The exact threshold therefore supplies no uniform dominance margin at equality without a hopping floor.
+Even at the threshold the dominant weight is strictly larger than one half for each irreducible chain. It can approach one half across different chains. For instance, at $`u=B`$ take a two-site chain with $`b_2=B-\eta`$ and $`J_1^2=B\eta`$ for $`0\lt \eta\lt B`$. The centered norm is $`B`$ and the dominant weight tends to one half as $`\eta\downarrow0`$. The exact threshold therefore supplies no uniform dominance margin at equality without a hopping floor.

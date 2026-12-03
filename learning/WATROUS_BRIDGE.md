@@ -27,7 +27,7 @@ The first expression describes the experiment in Watrous's state, channel and me
 
 ## A two-site calculation
 
-Let $`b>0`$ be the hopping and $`a`$ the second site energy relative to the first. The shifted Hamiltonian in the site basis is $`H_s=\left(\begin{smallmatrix}s&b\\b&a\end{smallmatrix}\right)`$. Subtracting its mean diagonal entry changes only the amplitude phase. The eigenvalue separation is $`\Omega_s=\sqrt{(a-s)^2+4b^2}`$, and
+Let $`b\gt 0`$ be the hopping and $`a`$ the second site energy relative to the first. The shifted Hamiltonian in the site basis is $`H_s=\left(\begin{smallmatrix}s&b\\b&a\end{smallmatrix}\right)`$. Subtracting its mean diagonal entry changes only the amplitude phase. The eigenvalue separation is $`\Omega_s=\sqrt{(a-s)^2+4b^2}`$, and
 
 ```math
 P_s(t)=1-\frac{4b^2}{\Omega_s^2}\sin^2(\Omega_s t/2).
